@@ -4,7 +4,7 @@ Proyecto de investigación del curso de Inteligencia Artificial (Tema 07: IA mul
 
 **Pregunta:** ¿un modelo multimodal (Gemini 3.5 Flash-Lite) lee correctamente valores de gráficos de barras y tablas, y mantiene la lectura cuando solo cambia la presentación (eje truncado, orden, distractores)?
 
-**Entregable:** [`IA_Investigacion_GrupoXX_Tema07.ipynb`](IA_Investigacion_GrupoXX_Tema07.ipynb)
+**Entregable:** [`IA_Investigacion_Grupo01_Tema07.ipynb`](IA_Investigacion_Grupo01_Tema07.ipynb)
 
 ## Estructura
 ```
