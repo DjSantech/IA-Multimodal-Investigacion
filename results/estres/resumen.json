@@ -1,17 +1,17 @@
 {
-  "estabilidad_entre_repeticiones_pct": 98.1,
+  "estabilidad_entre_repeticiones_pct": 69.2,
   "consistencia_familia_pct": null,
-  "tiempo_medio_s": 3.07,
-  "n_consultas": 55,
+  "tiempo_medio_s": 2.02,
+  "n_consultas": 156,
   "modelo_version": [
     "gemini-3.5-flash-lite"
   ],
   "acierto_por_variante": {
-    "barras/proporcion_clara": "11/11",
-    "barras/proporcion_truncada": "10/11",
-    "barras/res_40": "11/11",
-    "barras/res_30": "10/10",
-    "tabla/res_40": "6/6",
-    "tabla/res_30": "2/6"
+    "barras/proporcion_clara": "30/30",
+    "barras/proporcion_truncada": "28/30",
+    "barras/res_40": "30/30",
+    "barras/res_30": "30/30",
+    "tabla/res_40": "16/18",
+    "tabla/res_30": "5/18"
   }
 }
