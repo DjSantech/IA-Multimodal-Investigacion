@@ -1,7 +1,7 @@
 tipo,variante,aciertos,n,familias,error_abs_medio,sin_numero,pct_acierto
-barras,proporcion_clara,11,11,10,0.02,0,100.0
-barras,proporcion_truncada,10,11,10,3.54,0,90.9
-barras,res_40,11,11,10,0.18,0,100.0
-barras,res_30,10,10,10,0.4,0,100.0
-tabla,res_40,6,6,6,0.0,0,100.0
-tabla,res_30,2,6,6,871.67,0,33.3
+barras,proporcion_clara,30,30,10,0.02,0,100.0
+barras,proporcion_truncada,28,30,10,2.89,0,93.3
+barras,res_40,30,30,10,0.23,0,100.0
+barras,res_30,30,30,10,0.43,0,100.0
+tabla,res_40,16,18,6,0.44,0,88.9
+tabla,res_30,5,18,6,908.67,0,27.8

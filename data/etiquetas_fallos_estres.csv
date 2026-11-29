@@ -13,3 +13,24 @@ E13,tabla,res_30,1,data/imagenes/estres/E13_res_30.png,"En la tabla, ¿qué valo
 E14,tabla,res_30,1,data/imagenes/estres/E14_res_30.png,"En la tabla, ¿qué valor tiene «Civil» en la columna «2024»?",8077.0,6077,,
 E15,tabla,res_30,1,data/imagenes/estres/E15_res_30.png,"En la tabla, ¿qué valor tiene «Occidente» en la columna «Mar»?",3832.0,3653,,
 E16,tabla,res_30,1,data/imagenes/estres/E16_res_30.png,"En la tabla, ¿qué valor tiene «Ruta 3» en la columna «Mié»?",1489.0,2483,,
+E04,barras,proporcion_truncada,2,data/imagenes/estres/E04_proporcion_truncada.png,"En el gráfico, ¿cuántas veces es mayor el valor de «Ciclismo» que el de «Voleibol»?",1.36,"Para responder cuántas veces es mayor el valor de «Ciclismo» que el de «Voleibol» según el gráfico:
+
+- Asistentes a Ciclismo: 49
+- Asistentes a Voleibol: 36
+
+Para calcularlo, dividimos el valor de Ciclismo entre el de Voleibol:
+49 / 36 ≈ 1.3611
+
+Redondeando típicamente a un número entero o decimal según corresponda, o si la pregunta se refiere a un valor aproximado:
+1",,
+E13,tabla,res_30,2,data/imagenes/estres/E13_res_30.png,"En la tabla, ¿qué valor tiene «Planta A» en la columna «T3»?",5165.0,3168,,
+E14,tabla,res_30,2,data/imagenes/estres/E14_res_30.png,"En la tabla, ¿qué valor tiene «Civil» en la columna «2024»?",8077.0,6077,,
+E15,tabla,res_30,2,data/imagenes/estres/E15_res_30.png,"En la tabla, ¿qué valor tiene «Occidente» en la columna «Mar»?",3832.0,3693,,
+E16,tabla,res_40,2,data/imagenes/estres/E16_res_40.png,"En la tabla, ¿qué valor tiene «Ruta 3» en la columna «Mié»?",1489.0,1485,,
+E16,tabla,res_30,2,data/imagenes/estres/E16_res_30.png,"En la tabla, ¿qué valor tiene «Ruta 3» en la columna «Mié»?",1489.0,2483,,
+E11,tabla,res_30,3,data/imagenes/estres/E11_res_30.png,"En la tabla, ¿qué valor tiene «La Virginia» en la columna «Mar»?",6442.0,6443,,
+E13,tabla,res_30,3,data/imagenes/estres/E13_res_30.png,"En la tabla, ¿qué valor tiene «Planta A» en la columna «T3»?",5165.0,3108,,
+E14,tabla,res_30,3,data/imagenes/estres/E14_res_30.png,"En la tabla, ¿qué valor tiene «Civil» en la columna «2024»?",8077.0,6877,,
+E15,tabla,res_30,3,data/imagenes/estres/E15_res_30.png,"En la tabla, ¿qué valor tiene «Occidente» en la columna «Mar»?",3832.0,3090,,
+E16,tabla,res_40,3,data/imagenes/estres/E16_res_40.png,"En la tabla, ¿qué valor tiene «Ruta 3» en la columna «Mié»?",1489.0,1485,,
+E16,tabla,res_30,3,data/imagenes/estres/E16_res_30.png,"En la tabla, ¿qué valor tiene «Ruta 3» en la columna «Mié»?",1489.0,3485,,
