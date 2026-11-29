@@ -4,7 +4,7 @@ Todo se entrega por **rama propia + Pull Request** (así queda evidencia de qui�
 
 ## Semana 1 · Fuentes (Sección C del cuaderno)
 - [ ] Leer 5 fuentes de [fuentes_candidatas.md](fuentes_candidatas.md) (≥ 3 académicas, ≥ 2 de 2025–2026).
-- [ ] Llenar la tabla F1–F5 en `IA_Investigacion_GrupoXX_Tema07.ipynb` (sección C): referencia, año, tipo, aporte, limitación.
+- [ ] Llenar la tabla F1–F5 en `IA_Investigacion_Grupo01_Tema07.ipynb` (sección C): referencia, año, tipo, aporte, limitación.
 - [ ] Escribir la **síntesis crítica** (1 párrafo: en qué coinciden, en qué difieren, qué examina nuestro estudio).
 - [ ] Escribir la **motivación** (sección A, 3–4 líneas).
 - Rama: `januar/fuentes`
